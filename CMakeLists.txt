@@ -20,9 +20,6 @@ option(IMGUI_BACKEND_VULKAN   "Build the Vulkan renderer backend"     OFF)
 option(IMGUI_BACKEND_DX11     "Build the DX11 renderer backend"       OFF)
 option(IMGUI_BACKEND_DX12     "Build the DX12 renderer backend"       OFF)
 
-# --------------------- Configurations ---------------------
-set(CMAKE_CONFIGURATION_TYPES "Debug;Release" CACHE STRING "Configurations" FORCE)
-
 # ------------------------- Sources ------------------------
 set(IMGUI_SOURCES
     imgui.cpp
